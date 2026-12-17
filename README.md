@@ -5,6 +5,7 @@ A collaborative web platform that connects **communities facing real environment
 Master's thesis project (TFM) for the Master's in Web Sites and Applications Development, Universitat Oberta de Catalunya (UOC), completed in February 2026.
 
 **Live demo:** https://raices-en-red.netlify.app/
+**Demo accounts:** Community User: **user1c@gmail.com** Community password: **testtest** Professional User: **user1p@test.com** Professional password: **testtest** 
 
 > The interface is in Spanish, because the target users are Spanish-speaking communities in Latin America.
 
